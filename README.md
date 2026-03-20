@@ -20,11 +20,11 @@ High-resolution image for pig C in Fig 1, showing imperfect preservation (hemato
 
 PigE-hiRes-Fig1.tif 
 -
-High-resolution image for pig E in Fig 1, showing high quality  preservation (hematoxilin and eosin staining, neocortex). Paraffin embedding and staining was done by American Histology, scanning by Meyer Instruments. Capillaries in the gray matter are empty, there is no vacuolation in the white matter.
+High-resolution image for pig E in Fig 1, showing high quality preservation (hematoxilin and eosin staining, neocortex). Paraffin embedding and staining was done by American Histology, scanning by Meyer Instruments. Capillaries in the gray matter are empty, there is no vacuolation in the white matter.
 
 PigE-hiRes-cerebellum.tif 
 -
-High-resolution image for pig E, showing high quality ultrastructural preservation (hematoxilin and eosin staining, cerebellum). Paraffin embedding and staining was done by American Histology, scanning by Meyer Instruments. 
+High-resolution image for pig E, showing high quality preservation (hematoxilin and eosin staining, cerebellum). Paraffin embedding and staining was done by American Histology, scanning by Meyer Instruments. 
 
 PigE-waferSEM-Fig2.tif 
 -
